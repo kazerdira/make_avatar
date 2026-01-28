@@ -1,0 +1,166 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 
+    Hair 03 - Long Straight Hair with Bangs
+    Designed for avatar_maker package
+    Uses color placeholders: #HAIR_PRIMARY, #HAIR_SECONDARY
+  -->
+
+  <defs>
+    <!-- Main gradient -->
+    <linearGradient id="longHairGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#HAIR_PRIMARY"/>
+      <stop offset="80%" stop-color="#HAIR_PRIMARY"/>
+      <stop offset="100%" stop-color="#HAIR_SECONDARY"/>
+    </linearGradient>
+
+    <!-- Side shadow L -->
+    <linearGradient id="longShadowL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#HAIR_SECONDARY"/>
+      <stop offset="100%" stop-color="#HAIR_SECONDARY" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Side shadow R -->
+    <linearGradient id="longShadowR" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#HAIR_SECONDARY"/>
+      <stop offset="100%" stop-color="#HAIR_SECONDARY" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Highlight gradient -->
+    <linearGradient id="longHighlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.12"/>
+      <stop offset="30%" stop-color="white" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- BACK HAIR LAYER -->
+  <g id="backHair">
+    <!-- Main back mass -->
+    <path d="M25 45 
+             Q20 25 40 12 
+             Q65 2 100 2 
+             Q135 2 160 12 
+             Q180 25 175 45 
+             Q180 100 175 150 
+             Q170 180 160 200 
+             L40 200 
+             Q30 180 25 150 
+             Q20 100 25 45" 
+          fill="url(#longHairGrad)"/>
+  </g>
+
+  <!-- SIDE SHADOWS -->
+  <g id="longShadows">
+    <!-- Left edge shadow -->
+    <path d="M25 45 Q20 100 25 150 Q30 180 40 200 L50 200 Q45 180 42 150 Q38 100 40 50" 
+          fill="url(#longShadowL)" opacity="0.6"/>
+    
+    <!-- Right edge shadow -->
+    <path d="M175 45 Q180 100 175 150 Q170 180 160 200 L150 200 Q155 180 158 150 Q162 100 160 50" 
+          fill="url(#longShadowR)" opacity="0.6"/>
+    
+    <!-- Inner shadows -->
+    <path d="M50 55 Q45 100 48 150 Q50 180 55 200 L65 200 Q62 180 60 150 Q58 100 60 60" 
+          fill="#HAIR_SECONDARY" opacity="0.25"/>
+    <path d="M150 55 Q155 100 152 150 Q150 180 145 200 L135 200 Q138 180 140 150 Q142 100 140 60" 
+          fill="#HAIR_SECONDARY" opacity="0.25"/>
+  </g>
+
+  <!-- HIGHLIGHTS -->
+  <g id="longHighlights">
+    <!-- Main shine streak left -->
+    <path d="M55 50 Q52 100 55 150 Q58 180 62 200 L72 200 Q68 180 66 150 Q62 100 65 55" 
+          fill="url(#longHighlight)" opacity="0.8"/>
+    
+    <!-- Main shine streak right -->
+    <path d="M145 50 Q148 100 145 150 Q142 180 138 200 L128 200 Q132 180 134 150 Q138 100 135 55" 
+          fill="url(#longHighlight)" opacity="0.8"/>
+    
+    <!-- Top crown highlight -->
+    <ellipse cx="100" cy="18" rx="50" ry="15" fill="white" opacity="0.1"/>
+  </g>
+
+  <!-- BANGS / FRINGE -->
+  <g id="bangs">
+    <!-- Swept bangs shape -->
+    <path d="M40 48 
+             Q50 40 65 38 
+             Q80 38 90 45 
+             Q95 50 100 55 
+             Q105 50 110 45 
+             Q120 38 135 38 
+             Q150 40 160 48 
+             Q155 42 145 35 
+             Q125 28 100 28 
+             Q75 28 55 35 
+             Q45 42 40 48" 
+          fill="#HAIR_PRIMARY"/>
+    
+    <!-- Bang shadows -->
+    <path d="M50 46 Q55 42 68 40 Q72 45 70 50 Q60 48 50 46" 
+          fill="#HAIR_SECONDARY" opacity="0.3"/>
+    <path d="M150 46 Q145 42 132 40 Q128 45 130 50 Q140 48 150 46" 
+          fill="#HAIR_SECONDARY" opacity="0.3"/>
+    
+    <!-- Bang highlight -->
+    <path d="M65 40 Q80 35 100 38 Q120 35 135 40" 
+          stroke="white" stroke-width="1.5" fill="none" opacity="0.12"/>
+  </g>
+
+  <!-- HAIR STRANDS -->
+  <g id="longStrands" stroke="#HAIR_SECONDARY" fill="none" stroke-linecap="round">
+    <!-- Left side strands -->
+    <g stroke-width="1.5" opacity="0.25">
+      <path d="M35 55 Q32 100 35 150 Q38 180 42 200"/>
+      <path d="M42 52 Q38 100 42 150 Q45 180 50 200"/>
+      <path d="M50 50 Q45 100 50 150 Q54 180 58 200"/>
+      <path d="M58 48 Q52 100 58 150 Q62 180 66 200"/>
+    </g>
+    
+    <!-- Right side strands -->
+    <g stroke-width="1.5" opacity="0.25">
+      <path d="M165 55 Q168 100 165 150 Q162 180 158 200"/>
+      <path d="M158 52 Q162 100 158 150 Q155 180 150 200"/>
+      <path d="M150 50 Q155 100 150 150 Q146 180 142 200"/>
+      <path d="M142 48 Q148 100 142 150 Q138 180 134 200"/>
+    </g>
+    
+    <!-- Center strands -->
+    <g stroke-width="1" opacity="0.2">
+      <path d="M75 55 Q72 100 75 150 Q78 180 82 200"/>
+      <path d="M85 52 Q82 100 85 150 Q88 180 92 200"/>
+      <path d="M100 50 Q100 100 100 150 Q100 180 100 200"/>
+      <path d="M115 52 Q118 100 115 150 Q112 180 108 200"/>
+      <path d="M125 55 Q128 100 125 150 Q122 180 118 200"/>
+    </g>
+    
+    <!-- Bang strands -->
+    <g stroke-width="1.2" opacity="0.3">
+      <path d="M55 35 Q52 40 55 50"/>
+      <path d="M65 32 Q62 38 66 48"/>
+      <path d="M78 30 Q75 38 80 50"/>
+      <path d="M92 28 Q90 38 95 52"/>
+      <path d="M108 28 Q110 38 105 52"/>
+      <path d="M122 30 Q125 38 120 50"/>
+      <path d="M135 32 Q138 38 134 48"/>
+      <path d="M145 35 Q148 40 145 50"/>
+    </g>
+    
+    <!-- Fine detail strands -->
+    <g stroke-width="0.6" opacity="0.15">
+      <path d="M38 60 Q35 110 38 160 Q42 185 45 200"/>
+      <path d="M68 56 Q64 110 68 160 Q72 185 76 200"/>
+      <path d="M92 54 Q88 110 92 160 Q96 185 100 200"/>
+      <path d="M108 54 Q112 110 108 160 Q104 185 100 200"/>
+      <path d="M132 56 Q136 110 132 160 Q128 185 124 200"/>
+      <path d="M162 60 Q165 110 162 160 Q158 185 155 200"/>
+    </g>
+  </g>
+
+  <!-- HAIRLINE DETAIL -->
+  <g id="longHairline">
+    <path d="M45 45 Q60 35 80 32 Q100 30 120 32 Q140 35 155 45" 
+          stroke="#HAIR_SECONDARY" stroke-width="1" fill="none" opacity="0.3"/>
+  </g>
+
+</svg>

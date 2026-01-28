@@ -1,0 +1,172 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 
+    Beard 02 - Full Beard
+    Designed for avatar_maker package
+    Uses color placeholder: #BEARD
+  -->
+
+  <defs>
+    <!-- Main beard gradient -->
+    <radialGradient id="fullBeardGrad" cx="50%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#BEARD"/>
+      <stop offset="70%" stop-color="#BEARD"/>
+      <stop offset="100%" stop-color="#BEARD" stop-opacity="0.7"/>
+    </radialGradient>
+
+    <!-- Depth shadow -->
+    <linearGradient id="beardDepth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BEARD"/>
+      <stop offset="100%" stop-color="#BEARD" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <!-- Side shadow L -->
+    <linearGradient id="beardSideL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Side shadow R -->
+    <linearGradient id="beardSideR" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- MAIN BEARD SHAPE -->
+  <g id="mainBeard">
+    <!-- Full beard mass -->
+    <path d="M42 95 
+             Q35 110 38 135 
+             Q42 160 60 175 
+             Q80 188 100 190 
+             Q120 188 140 175 
+             Q158 160 162 135 
+             Q165 110 158 95 
+             Q150 105 140 110 
+             Q120 118 100 120 
+             Q80 118 60 110 
+             Q50 105 42 95" 
+          fill="url(#fullBeardGrad)"/>
+    
+    <!-- Chin point -->
+    <ellipse cx="100" cy="178" rx="25" ry="15" fill="#BEARD"/>
+  </g>
+
+  <!-- BEARD SHADOWS -->
+  <g id="beardShadows">
+    <!-- Left side shadow -->
+    <path d="M42 95 Q35 110 38 130 L50 125 Q48 110 50 98" 
+          fill="url(#beardSideL)"/>
+    
+    <!-- Right side shadow -->
+    <path d="M158 95 Q165 110 162 130 L150 125 Q152 110 150 98" 
+          fill="url(#beardSideR)"/>
+    
+    <!-- Under-mouth shadow -->
+    <ellipse cx="100" cy="125" rx="25" ry="8" fill="#000000" opacity="0.1"/>
+    
+    <!-- Chin center depth -->
+    <path d="M80 150 Q100 165 120 150 Q115 160 100 168 Q85 160 80 150" 
+          fill="#000000" opacity="0.15"/>
+  </g>
+
+  <!-- MUSTACHE -->
+  <g id="mustache">
+    <!-- Mustache shape -->
+    <path d="M70 105 
+             Q80 100 90 102 
+             Q95 103 98 108 
+             L100 110 
+             L102 108 
+             Q105 103 110 102 
+             Q120 100 130 105 
+             Q125 108 115 110 
+             Q105 112 100 115 
+             Q95 112 85 110 
+             Q75 108 70 105" 
+          fill="#BEARD"/>
+    
+    <!-- Mustache detail -->
+    <path d="M72 106 Q85 102 98 108" 
+          stroke="#BEARD" stroke-width="2" fill="none" opacity="0.7"/>
+    <path d="M128 106 Q115 102 102 108" 
+          stroke="#BEARD" stroke-width="2" fill="none" opacity="0.7"/>
+  </g>
+
+  <!-- HAIR TEXTURE -->
+  <g id="beardTexture" stroke="#BEARD" fill="none" stroke-linecap="round">
+    <!-- Vertical strokes - chin -->
+    <g stroke-width="1.5" opacity="0.4">
+      <path d="M85 145 Q83 160 88 175"/>
+      <path d="M92 148 Q90 165 95 180"/>
+      <path d="M100 150 Q100 168 100 185"/>
+      <path d="M108 148 Q110 165 105 180"/>
+      <path d="M115 145 Q117 160 112 175"/>
+    </g>
+    
+    <!-- Jaw strokes left -->
+    <g stroke-width="1.2" opacity="0.35">
+      <path d="M50 105 Q45 120 50 140"/>
+      <path d="M55 108 Q50 125 55 145"/>
+      <path d="M62 112 Q55 130 62 150"/>
+      <path d="M70 115 Q62 135 70 155"/>
+      <path d="M78 118 Q70 140 78 162"/>
+    </g>
+    
+    <!-- Jaw strokes right -->
+    <g stroke-width="1.2" opacity="0.35">
+      <path d="M150 105 Q155 120 150 140"/>
+      <path d="M145 108 Q150 125 145 145"/>
+      <path d="M138 112 Q145 130 138 150"/>
+      <path d="M130 115 Q138 135 130 155"/>
+      <path d="M122 118 Q130 140 122 162"/>
+    </g>
+    
+    <!-- Fine detail strokes -->
+    <g stroke-width="0.8" opacity="0.25">
+      <path d="M60 130 Q55 145 62 165"/>
+      <path d="M75 135 Q68 155 78 172"/>
+      <path d="M90 140 Q85 160 92 178"/>
+      <path d="M110 140 Q115 160 108 178"/>
+      <path d="M125 135 Q132 155 122 172"/>
+      <path d="M140 130 Q145 145 138 165"/>
+    </g>
+  </g>
+
+  <!-- SIDEBURNS -->
+  <g id="fullSideburns">
+    <!-- Left sideburn -->
+    <path d="M45 72 
+             Q40 82 42 95 
+             Q48 88 50 78 
+             Q48 72 45 72" 
+          fill="#BEARD"/>
+    
+    <!-- Right sideburn -->
+    <path d="M155 72 
+             Q160 82 158 95 
+             Q152 88 150 78 
+             Q152 72 155 72" 
+          fill="#BEARD"/>
+    
+    <!-- Sideburn strokes -->
+    <g stroke="#BEARD" stroke-width="1" fill="none" opacity="0.4">
+      <path d="M44 75 Q42 85 45 95"/>
+      <path d="M48 74 Q45 84 48 92"/>
+      <path d="M156 75 Q158 85 155 95"/>
+      <path d="M152 74 Q155 84 152 92"/>
+    </g>
+  </g>
+
+  <!-- CHEEK LINE -->
+  <g id="cheekLine">
+    <!-- Left cheek edge -->
+    <path d="M48 90 Q45 100 48 115" 
+          stroke="#BEARD" stroke-width="1.5" fill="none" opacity="0.5"/>
+    
+    <!-- Right cheek edge -->
+    <path d="M152 90 Q155 100 152 115" 
+          stroke="#BEARD" stroke-width="1.5" fill="none" opacity="0.5"/>
+  </g>
+
+</svg>

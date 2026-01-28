@@ -1,0 +1,86 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="highlightGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="warmthGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffb3b3" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ffb3b3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- NECK -->
+  <g id="neck_group">
+    <path d="M72 130 
+             L72 170 
+             Q72 180 85 185 
+             L115 185 
+             Q128 180 128 170 
+             L128 130 
+             Z" fill="#SKIN"/>
+    <path d="M72 130 L72 155 Q100 165 128 155 L128 130 Z" fill="#SKIN_SHADOW" opacity="0.4"/>
+  </g>
+  
+  <!-- EARS -->
+  <g id="ears_group">
+    <path d="M48 95 
+             Q40 90 38 105 
+             Q36 120 45 128 
+             L55 120 Z" fill="#SKIN"/>
+    <path d="M48 95 Q40 90 38 105 Q36 120 45 128" fill="none" stroke="#SKIN_SHADOW" stroke-width="1" opacity="0.5"/>
+    <path d="M152 95 
+             Q160 90 162 105 
+             Q164 120 155 128 
+             L145 120 Z" fill="#SKIN"/>
+    <path d="M152 95 Q160 90 162 105 Q164 120 155 128" fill="none" stroke="#SKIN_SHADOW" stroke-width="1" opacity="0.5"/>
+  </g>
+  
+  <!-- MAIN FACE -->
+  <g id="face_base">
+    <!-- Base face shape -->
+    <path d="M100 25
+             C 130 25, 155 45, 155 75 
+             C 155 95, 152 105, 148 120 
+             Q 142 145 100 155 
+             Q 58 145 52 120 
+             C 48 105, 45 95, 45 75 
+             C 45 45, 70 25, 100 25 
+             Z" fill="#SKIN"/>
+    
+    <!-- Edge shadow overlay -->
+    <path d="M100 120
+             Q 142 115 148 100 
+             C 152 90, 155 80, 155 75 
+             C 155 85, 152 105, 148 120 
+             Q 142 145 100 155 
+             Q 58 145 52 120 
+             C 48 105, 45 85, 45 75 
+             C 45 80, 48 90, 52 100 
+             Q 58 115 100 120 
+             Z" fill="#SKIN_SHADOW" opacity="0.2"/>
+  </g>
+  
+  <!-- CHEEK WARMTH -->
+  <g id="face_warmth" opacity="0.6">
+    <ellipse cx="55" cy="95" rx="18" ry="15" fill="url(#warmthGradient)"/>
+    <ellipse cx="145" cy="95" rx="18" ry="15" fill="url(#warmthGradient)"/>
+  </g>
+  
+  <!-- FACE CONTOUR SHADOWS -->
+  <g id="face_contour">
+    <ellipse cx="70" cy="85" rx="12" ry="8" fill="#SKIN_SHADOW" opacity="0.1"/>
+    <ellipse cx="130" cy="85" rx="12" ry="8" fill="#SKIN_SHADOW" opacity="0.1"/>
+    <path d="M45 70 Q 50 70 52 85 L 45 85 Z" fill="#SKIN_SHADOW" opacity="0.15"/>
+    <path d="M155 70 Q 150 70 148 85 L 155 85 Z" fill="#SKIN_SHADOW" opacity="0.15"/>
+    <path d="M90 148 Q 100 152 110 148" fill="none" stroke="#SKIN_SHADOW" stroke-width="2" opacity="0.15" stroke-linecap="round"/>
+  </g>
+  
+  <!-- FACE HIGHLIGHTS -->
+  <g id="face_highlights">
+    <ellipse cx="100" cy="50" rx="25" ry="12" fill="url(#highlightGlow)"/>
+    <ellipse cx="65" cy="78" rx="10" ry="5" fill="white" opacity="0.1" transform="rotate(-20 65 78)"/>
+    <ellipse cx="135" cy="78" rx="10" ry="5" fill="white" opacity="0.1" transform="rotate(20 135 78)"/>
+    <ellipse cx="100" cy="140" rx="12" ry="6" fill="url(#highlightGlow)" opacity="0.5"/>
+  </g>
+</svg>

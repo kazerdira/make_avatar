@@ -1,0 +1,155 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 
+    Hair 01 - Short Natural Hair
+    Designed for avatar_maker package
+    Uses color placeholders: #HAIR_PRIMARY, #HAIR_SECONDARY
+  -->
+
+  <defs>
+    <!-- Main hair gradient -->
+    <radialGradient id="shortHairGrad" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#HAIR_PRIMARY"/>
+      <stop offset="70%" stop-color="#HAIR_PRIMARY"/>
+      <stop offset="100%" stop-color="#HAIR_SECONDARY"/>
+    </radialGradient>
+
+    <!-- Top highlight -->
+    <radialGradient id="shortHairHL" cx="50%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Side shadow left -->
+    <linearGradient id="shortShadowL" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#HAIR_SECONDARY"/>
+      <stop offset="100%" stop-color="#HAIR_SECONDARY" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Side shadow right -->
+    <linearGradient id="shortShadowR" x1="100%" y1="50%" x2="0%" y2="50%">
+      <stop offset="0%" stop-color="#HAIR_SECONDARY"/>
+      <stop offset="100%" stop-color="#HAIR_SECONDARY" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- MAIN HAIR MASS -->
+  <g id="mainHairMass">
+    <!-- Base hair shape -->
+    <path d="M35 55 
+             Q32 35 45 18 
+             Q65 5 100 5 
+             Q135 5 155 18 
+             Q168 35 165 55 
+             Q165 45 150 35 
+             Q130 25 100 22 
+             Q70 25 50 35 
+             Q35 45 35 55" 
+          fill="url(#shortHairGrad)"/>
+    
+    <!-- Side volume left -->
+    <path d="M35 55 
+             Q30 60 32 70 
+             Q38 60 45 50 
+             Q50 40 35 55" 
+          fill="#HAIR_PRIMARY"/>
+    
+    <!-- Side volume right -->
+    <path d="M165 55 
+             Q170 60 168 70 
+             Q162 60 155 50 
+             Q150 40 165 55" 
+          fill="#HAIR_PRIMARY"/>
+  </g>
+
+  <!-- HAIR SHADOWS -->
+  <g id="hairShadows">
+    <!-- Left side shadow -->
+    <path d="M35 50 Q30 60 35 75 Q45 65 50 50 Q45 40 35 50" 
+          fill="url(#shortShadowL)" opacity="0.7"/>
+    
+    <!-- Right side shadow -->
+    <path d="M165 50 Q170 60 165 75 Q155 65 150 50 Q155 40 165 50" 
+          fill="url(#shortShadowR)" opacity="0.7"/>
+    
+    <!-- Under-volume shadow -->
+    <path d="M45 50 Q60 60 100 55 Q140 60 155 50 Q145 45 100 42 Q55 45 45 50" 
+          fill="#HAIR_SECONDARY" opacity="0.4"/>
+  </g>
+
+  <!-- HAIR HIGHLIGHTS -->
+  <g id="hairHighlights">
+    <!-- Main top highlight -->
+    <ellipse cx="100" cy="20" rx="40" ry="15" fill="url(#shortHairHL)"/>
+    
+    <!-- Streak highlights -->
+    <path d="M60 18 Q70 12 85 15" stroke="#HAIR_PRIMARY" stroke-width="3" fill="none" opacity="0.3"/>
+    <path d="M75 14 Q90 8 110 12" stroke="#HAIR_PRIMARY" stroke-width="2" fill="none" opacity="0.25"/>
+    <path d="M115 15 Q130 12 140 18" stroke="#HAIR_PRIMARY" stroke-width="3" fill="none" opacity="0.3"/>
+  </g>
+
+  <!-- HAIR STRANDS -->
+  <g id="hairStrands" stroke="#HAIR_SECONDARY" fill="none" stroke-linecap="round">
+    <!-- Front strands -->
+    <g stroke-width="2" opacity="0.4">
+      <path d="M50 40 Q48 32 52 22"/>
+      <path d="M60 38 Q58 28 62 18"/>
+      <path d="M70 36 Q68 25 73 14"/>
+      <path d="M80 35 Q78 22 82 12"/>
+      <path d="M90 34 Q88 20 92 10"/>
+      <path d="M100 33 Q100 18 100 8"/>
+      <path d="M110 34 Q112 20 108 10"/>
+      <path d="M120 35 Q122 22 118 12"/>
+      <path d="M130 36 Q132 25 127 14"/>
+      <path d="M140 38 Q142 28 138 18"/>
+      <path d="M150 40 Q152 32 148 22"/>
+    </g>
+    
+    <!-- Side strands left -->
+    <g stroke-width="1.5" opacity="0.35">
+      <path d="M42 50 Q38 42 45 32"/>
+      <path d="M38 58 Q34 50 40 40"/>
+      <path d="M35 65 Q30 55 38 48"/>
+    </g>
+    
+    <!-- Side strands right -->
+    <g stroke-width="1.5" opacity="0.35">
+      <path d="M158 50 Q162 42 155 32"/>
+      <path d="M162 58 Q166 50 160 40"/>
+      <path d="M165 65 Q170 55 162 48"/>
+    </g>
+    
+    <!-- Detail strands -->
+    <g stroke-width="1" opacity="0.25">
+      <path d="M55 42 Q52 35 56 25"/>
+      <path d="M65 40 Q62 30 67 20"/>
+      <path d="M75 38 Q72 28 77 16"/>
+      <path d="M85 36 Q82 24 87 14"/>
+      <path d="M95 35 Q92 22 97 12"/>
+      <path d="M105 35 Q108 22 103 12"/>
+      <path d="M115 36 Q118 24 113 14"/>
+      <path d="M125 38 Q128 28 123 16"/>
+      <path d="M135 40 Q138 30 133 20"/>
+      <path d="M145 42 Q148 35 144 25"/>
+    </g>
+  </g>
+
+  <!-- HAIRLINE DETAIL -->
+  <g id="hairline">
+    <!-- Hairline edge -->
+    <path d="M45 48 
+             Q55 42 70 38 
+             Q85 35 100 34 
+             Q115 35 130 38 
+             Q145 42 155 48" 
+          stroke="#HAIR_SECONDARY" stroke-width="1" fill="none" opacity="0.4"/>
+    
+    <!-- Baby hairs / edge detail -->
+    <g stroke="#HAIR_PRIMARY" stroke-width="0.5" fill="none" opacity="0.3">
+      <path d="M50 46 Q48 50 52 52"/>
+      <path d="M55 44 Q53 48 57 50"/>
+      <path d="M145 44 Q147 48 143 50"/>
+      <path d="M150 46 Q152 50 148 52"/>
+    </g>
+  </g>
+
+</svg>

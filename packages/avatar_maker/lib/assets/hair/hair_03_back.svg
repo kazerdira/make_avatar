@@ -1,0 +1,7 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Long hair back layer (renders behind face) -->
+  <path d="M20 70 Q15 150 35 200 L165 200 Q185 150 180 70 Q180 120 175 200 L25 200 Q20 120 20 70" fill="#HAIR_PRIMARY"/>
+  <!-- Hair shadow -->
+  <path d="M35 120 Q35 160 40 200 L50 200 Q45 160 45 120" fill="#HAIR_SECONDARY" opacity="0.3"/>
+  <path d="M165 120 Q165 160 160 200 L150 200 Q155 160 155 120" fill="#HAIR_SECONDARY" opacity="0.3"/>
+</svg>

@@ -1,0 +1,145 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 
+    Nose 01 - Natural Realistic Nose
+    Designed for avatar_maker package
+    Uses color placeholders: #SKIN, #SKIN_SHADOW
+  -->
+
+  <defs>
+    <!-- Nose bridge highlight -->
+    <linearGradient id="noseBridgeHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="white" stop-opacity="0"/>
+      <stop offset="50%" stop-color="white" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Left side shadow -->
+    <linearGradient id="noseLeftShadow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#SKIN_SHADOW" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#SKIN_SHADOW" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Right side shadow -->
+    <linearGradient id="noseRightShadow" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#SKIN_SHADOW" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#SKIN_SHADOW" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Nostril gradient -->
+    <radialGradient id="nostrilGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#SKIN_SHADOW"/>
+      <stop offset="70%" stop-color="#SKIN_SHADOW" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#SKIN_SHADOW" stop-opacity="0.4"/>
+    </radialGradient>
+  </defs>
+
+  <!-- NOSE STRUCTURE -->
+  <g id="noseStructure">
+    <!-- Nose bridge - subtle shape -->
+    <path d="M97 48 
+             Q96 55 95 65 
+             Q94 75 93 82 
+             L100 82 
+             L107 82 
+             Q106 75 105 65 
+             Q104 55 103 48" 
+          fill="#SKIN" opacity="0.15"/>
+    
+    <!-- Nose bridge left shadow -->
+    <path d="M93 50 Q92 65 91 78 L95 80 Q95 67 96 52" 
+          fill="url(#noseLeftShadow)"/>
+    
+    <!-- Nose bridge right shadow -->
+    <path d="M107 50 Q108 65 109 78 L105 80 Q105 67 104 52" 
+          fill="url(#noseRightShadow)"/>
+    
+    <!-- Nose bridge highlight (center) -->
+    <path d="M98 48 L97 75 L100 78 L103 75 L102 48" 
+          fill="url(#noseBridgeHighlight)"/>
+  </g>
+
+  <!-- NOSE TIP AND BALL -->
+  <g id="noseTip">
+    <!-- Main nose ball shape -->
+    <ellipse cx="100" cy="88" rx="12" ry="8" fill="#SKIN" opacity="0.4"/>
+    
+    <!-- Nose ball highlight -->
+    <ellipse cx="100" cy="85" rx="6" ry="4" fill="white" opacity="0.1"/>
+    
+    <!-- Nose tip definition -->
+    <path d="M92 84 
+             Q88 88 90 93 
+             Q95 98 100 98 
+             Q105 98 110 93 
+             Q112 88 108 84" 
+          fill="#SKIN" opacity="0.2"/>
+    
+    <!-- Tip center highlight -->
+    <ellipse cx="100" cy="88" rx="5" ry="3" fill="white" opacity="0.15"/>
+    
+    <!-- Bottom nose shadow -->
+    <path d="M88 92 Q94 100 100 100 Q106 100 112 92" 
+          stroke="#SKIN_SHADOW" stroke-width="1.5" fill="none" opacity="0.25"/>
+  </g>
+
+  <!-- NOSTRILS -->
+  <g id="nostrils">
+    <!-- Left nostril shape -->
+    <ellipse cx="92" cy="94" rx="5" ry="3.5" fill="url(#nostrilGrad)" opacity="0.6"/>
+    
+    <!-- Left nostril rim highlight -->
+    <path d="M88 92 Q90 91 94 91" stroke="white" stroke-width="0.5" fill="none" opacity="0.1"/>
+    
+    <!-- Left nostril inner shadow -->
+    <ellipse cx="92" cy="94" rx="3" ry="2" fill="#SKIN_SHADOW" opacity="0.4"/>
+    
+    <!-- Right nostril shape -->
+    <ellipse cx="108" cy="94" rx="5" ry="3.5" fill="url(#nostrilGrad)" opacity="0.6"/>
+    
+    <!-- Right nostril rim highlight -->
+    <path d="M104 91 Q108 91 112 92" stroke="white" stroke-width="0.5" fill="none" opacity="0.1"/>
+    
+    <!-- Right nostril inner shadow -->
+    <ellipse cx="108" cy="94" rx="3" ry="2" fill="#SKIN_SHADOW" opacity="0.4"/>
+    
+    <!-- Septum shadow -->
+    <path d="M98 94 L100 97 L102 94" stroke="#SKIN_SHADOW" stroke-width="0.5" fill="none" opacity="0.3"/>
+  </g>
+
+  <!-- NOSE WINGS (ALA) -->
+  <g id="noseWings">
+    <!-- Left wing contour -->
+    <path d="M85 90 
+             Q82 92 82 96 
+             Q83 100 88 98 
+             Q92 97 93 94" 
+          fill="#SKIN" opacity="0.25"/>
+    
+    <!-- Left wing shadow -->
+    <path d="M84 91 Q82 94 83 98" 
+          stroke="#SKIN_SHADOW" stroke-width="1" fill="none" opacity="0.3"/>
+    
+    <!-- Right wing contour -->
+    <path d="M115 90 
+             Q118 92 118 96 
+             Q117 100 112 98 
+             Q108 97 107 94" 
+          fill="#SKIN" opacity="0.25"/>
+    
+    <!-- Right wing shadow -->
+    <path d="M116 91 Q118 94 117 98" 
+          stroke="#SKIN_SHADOW" stroke-width="1" fill="none" opacity="0.3"/>
+  </g>
+
+  <!-- SUBTLE CREASES -->
+  <g id="noseCreases">
+    <!-- Left nasolabial area hint -->
+    <path d="M82 98 Q80 105 78 115" 
+          stroke="#SKIN_SHADOW" stroke-width="0.8" fill="none" opacity="0.15"/>
+    
+    <!-- Right nasolabial area hint -->
+    <path d="M118 98 Q120 105 122 115" 
+          stroke="#SKIN_SHADOW" stroke-width="0.8" fill="none" opacity="0.15"/>
+  </g>
+
+</svg>

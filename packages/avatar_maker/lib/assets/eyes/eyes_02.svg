@@ -1,0 +1,199 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 
+    Eyes 02 - Larger Expressive Eyes
+    Designed for avatar_maker package
+    Uses color placeholders: #EYE_PRIMARY, #EYE_SECONDARY, #EYE_WHITE
+  -->
+
+  <defs>
+    <!-- Sclera gradient - subtle shading -->
+    <radialGradient id="scleraGrad2" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#EYE_WHITE"/>
+      <stop offset="80%" stop-color="#EYE_WHITE"/>
+      <stop offset="100%" stop-color="#d8d8d8"/>
+    </radialGradient>
+
+    <!-- Iris outer gradient -->
+    <radialGradient id="irisOuterGrad2" cx="48%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#EYE_PRIMARY"/>
+      <stop offset="60%" stop-color="#EYE_PRIMARY"/>
+      <stop offset="100%" stop-color="#EYE_SECONDARY"/>
+    </radialGradient>
+
+    <!-- Iris inner detail -->
+    <radialGradient id="irisInnerGrad2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EYE_SECONDARY"/>
+      <stop offset="50%" stop-color="#EYE_PRIMARY"/>
+      <stop offset="100%" stop-color="#EYE_SECONDARY"/>
+    </radialGradient>
+
+    <!-- Pupil gradient -->
+    <radialGradient id="pupilGrad2" cx="45%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#0a0a0a"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+
+    <!-- Upper lid shadow -->
+    <linearGradient id="lidShadow2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- LEFT EYE -->
+  <g id="leftEye">
+    <!-- Sclera (white of eye) - larger oval -->
+    <ellipse cx="65" cy="60" rx="22" ry="17" fill="url(#scleraGrad2)"/>
+    
+    <!-- Sclera subtle border -->
+    <ellipse cx="65" cy="60" rx="22" ry="17" fill="none" stroke="#cccccc" stroke-width="0.5"/>
+    
+    <!-- Blood vessel hints -->
+    <path d="M45 58 Q50 59 54 60" stroke="#ffaaaa" stroke-width="0.3" fill="none" opacity="0.4"/>
+    <path d="M46 62 Q50 61 53 60" stroke="#ffaaaa" stroke-width="0.3" fill="none" opacity="0.3"/>
+    <path d="M85 57 Q80 58 76 59" stroke="#ffaaaa" stroke-width="0.3" fill="none" opacity="0.4"/>
+    
+    <!-- Iris outer ring -->
+    <circle cx="66" cy="61" r="12" fill="url(#irisOuterGrad2)"/>
+    
+    <!-- Iris inner detail ring -->
+    <circle cx="66" cy="61" r="10" fill="url(#irisInnerGrad2)"/>
+    
+    <!-- Iris pattern lines (radial) -->
+    <g opacity="0.15">
+      <line x1="66" y1="51" x2="66" y2="55" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="72" y1="53" x2="70" y2="56" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="76" y1="58" x2="73" y2="59" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="76" y1="64" x2="73" y2="63" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="72" y1="69" x2="70" y2="66" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="66" y1="71" x2="66" y2="67" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="60" y1="69" x2="62" y2="66" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="56" y1="64" x2="59" y2="63" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="56" y1="58" x2="59" y2="59" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="60" y1="53" x2="62" y2="56" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+    </g>
+    
+    <!-- Limbal ring -->
+    <circle cx="66" cy="61" r="12" fill="none" stroke="#EYE_SECONDARY" stroke-width="1.2"/>
+    
+    <!-- Pupil -->
+    <circle cx="67" cy="61" r="5.5" fill="url(#pupilGrad2)"/>
+    
+    <!-- Primary highlight -->
+    <ellipse cx="71" cy="55" rx="3.5" ry="2.5" fill="white" opacity="0.92"/>
+    
+    <!-- Secondary highlight -->
+    <circle cx="73" cy="58" r="1.2" fill="white" opacity="0.6"/>
+    
+    <!-- Tertiary subtle highlight -->
+    <circle cx="61" cy="66" r="1.8" fill="white" opacity="0.35"/>
+    
+    <!-- Upper eyelid shadow cast on eye -->
+    <ellipse cx="65" cy="52" rx="18" ry="8" fill="url(#lidShadow2)"/>
+    
+    <!-- Upper eyelid line -->
+    <path d="M43 54 Q52 42 65 44 Q78 42 87 54" 
+          stroke="#3a3a3a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    
+    <!-- Eyelid crease -->
+    <path d="M48 48 Q58 38 65 39 Q72 38 82 48" 
+          stroke="#SKIN_SHADOW" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.4"/>
+    
+    <!-- Lower eyelid subtle line -->
+    <path d="M47 70 Q55 76 65 77 Q75 76 83 70" 
+          stroke="#SKIN_SHADOW" stroke-width="0.8" fill="none" stroke-linecap="round" opacity="0.3"/>
+    
+    <!-- Lower lash line hint -->
+    <path d="M48 69 Q57 74 65 75 Q73 74 82 69" 
+          stroke="#555555" stroke-width="0.6" fill="none" opacity="0.4"/>
+    
+    <!-- Eyelashes upper -->
+    <g stroke="#2a2a2a" stroke-width="1" fill="none" stroke-linecap="round">
+      <path d="M45 55 Q44 52 43 50"/>
+      <path d="M50 50 Q49 47 48 45"/>
+      <path d="M55 47 Q54 44 54 42"/>
+      <path d="M60 45 Q59 42 59 40"/>
+      <path d="M65 44 Q65 41 65 39"/>
+      <path d="M70 45 Q71 42 71 40"/>
+      <path d="M75 47 Q76 44 76 42"/>
+      <path d="M80 50 Q81 47 82 45"/>
+      <path d="M85 55 Q86 52 87 50"/>
+    </g>
+  </g>
+
+  <!-- RIGHT EYE -->
+  <g id="rightEye">
+    <!-- Sclera -->
+    <ellipse cx="135" cy="60" rx="22" ry="17" fill="url(#scleraGrad2)"/>
+    <ellipse cx="135" cy="60" rx="22" ry="17" fill="none" stroke="#cccccc" stroke-width="0.5"/>
+    
+    <!-- Blood vessel hints -->
+    <path d="M155 58 Q150 59 146 60" stroke="#ffaaaa" stroke-width="0.3" fill="none" opacity="0.4"/>
+    <path d="M154 62 Q150 61 147 60" stroke="#ffaaaa" stroke-width="0.3" fill="none" opacity="0.3"/>
+    <path d="M115 57 Q120 58 124 59" stroke="#ffaaaa" stroke-width="0.3" fill="none" opacity="0.4"/>
+    
+    <!-- Iris outer -->
+    <circle cx="134" cy="61" r="12" fill="url(#irisOuterGrad2)"/>
+    
+    <!-- Iris inner -->
+    <circle cx="134" cy="61" r="10" fill="url(#irisInnerGrad2)"/>
+    
+    <!-- Iris pattern lines -->
+    <g opacity="0.15">
+      <line x1="134" y1="51" x2="134" y2="55" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="140" y1="53" x2="138" y2="56" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="144" y1="58" x2="141" y2="59" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="144" y1="64" x2="141" y2="63" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="140" y1="69" x2="138" y2="66" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="134" y1="71" x2="134" y2="67" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="128" y1="69" x2="130" y2="66" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="124" y1="64" x2="127" y2="63" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="124" y1="58" x2="127" y2="59" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+      <line x1="128" y1="53" x2="130" y2="56" stroke="#EYE_SECONDARY" stroke-width="0.5"/>
+    </g>
+    
+    <!-- Limbal ring -->
+    <circle cx="134" cy="61" r="12" fill="none" stroke="#EYE_SECONDARY" stroke-width="1.2"/>
+    
+    <!-- Pupil -->
+    <circle cx="133" cy="61" r="5.5" fill="url(#pupilGrad2)"/>
+    
+    <!-- Highlights -->
+    <ellipse cx="129" cy="55" rx="3.5" ry="2.5" fill="white" opacity="0.92"/>
+    <circle cx="127" cy="58" r="1.2" fill="white" opacity="0.6"/>
+    <circle cx="139" cy="66" r="1.8" fill="white" opacity="0.35"/>
+    
+    <!-- Upper lid shadow -->
+    <ellipse cx="135" cy="52" rx="18" ry="8" fill="url(#lidShadow2)"/>
+    
+    <!-- Upper eyelid -->
+    <path d="M113 54 Q122 42 135 44 Q148 42 157 54" 
+          stroke="#3a3a3a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    
+    <!-- Crease -->
+    <path d="M118 48 Q128 38 135 39 Q142 38 152 48" 
+          stroke="#SKIN_SHADOW" stroke-width="1" fill="none" stroke-linecap="round" opacity="0.4"/>
+    
+    <!-- Lower lid -->
+    <path d="M117 70 Q125 76 135 77 Q145 76 153 70" 
+          stroke="#SKIN_SHADOW" stroke-width="0.8" fill="none" stroke-linecap="round" opacity="0.3"/>
+    
+    <!-- Lower lash hint -->
+    <path d="M118 69 Q127 74 135 75 Q143 74 152 69" 
+          stroke="#555555" stroke-width="0.6" fill="none" opacity="0.4"/>
+    
+    <!-- Eyelashes -->
+    <g stroke="#2a2a2a" stroke-width="1" fill="none" stroke-linecap="round">
+      <path d="M155 55 Q156 52 157 50"/>
+      <path d="M150 50 Q151 47 152 45"/>
+      <path d="M145 47 Q146 44 146 42"/>
+      <path d="M140 45 Q141 42 141 40"/>
+      <path d="M135 44 Q135 41 135 39"/>
+      <path d="M130 45 Q129 42 129 40"/>
+      <path d="M125 47 Q124 44 124 42"/>
+      <path d="M120 50 Q119 47 118 45"/>
+      <path d="M115 55 Q114 52 113 50"/>
+    </g>
+  </g>
+
+</svg>

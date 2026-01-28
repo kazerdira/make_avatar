@@ -1,0 +1,144 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 
+    Glasses 02 - Rectangular/Modern Glasses
+    Designed for avatar_maker package
+    Uses color placeholders: #ACCESSORY_PRIMARY, #ACCESSORY_SECONDARY
+  -->
+
+  <defs>
+    <!-- Frame gradient -->
+    <linearGradient id="rectFrameGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ACCESSORY_PRIMARY"/>
+      <stop offset="50%" stop-color="#ACCESSORY_SECONDARY"/>
+      <stop offset="100%" stop-color="#ACCESSORY_PRIMARY"/>
+    </linearGradient>
+
+    <!-- Lens tint -->
+    <linearGradient id="rectLensTint" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ACCESSORY_SECONDARY" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <!-- Lens reflection -->
+    <linearGradient id="rectReflect" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.3"/>
+      <stop offset="30%" stop-color="white" stop-opacity="0"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- LEFT LENS -->
+  <g id="leftRectLens">
+    <!-- Lens shape - rounded rectangle -->
+    <rect x="42" y="48" width="48" height="28" rx="4" ry="4" fill="url(#rectLensTint)"/>
+    
+    <!-- Top reflection -->
+    <path d="M46 52 L85 52 L85 56 Q65 54 46 58 Z" fill="url(#rectReflect)"/>
+    
+    <!-- Corner highlight -->
+    <path d="M48 52 Q52 50 58 52" stroke="white" stroke-width="0.8" fill="none" opacity="0.25"/>
+  </g>
+
+  <!-- RIGHT LENS -->
+  <g id="rightRectLens">
+    <!-- Lens shape -->
+    <rect x="110" y="48" width="48" height="28" rx="4" ry="4" fill="url(#rectLensTint)"/>
+    
+    <!-- Top reflection -->
+    <path d="M114 52 L153 52 L153 56 Q133 54 114 58 Z" fill="url(#rectReflect)"/>
+    
+    <!-- Corner highlight -->
+    <path d="M116 52 Q120 50 126 52" stroke="white" stroke-width="0.8" fill="none" opacity="0.25"/>
+  </g>
+
+  <!-- LEFT FRAME -->
+  <g id="leftRectFrame">
+    <!-- Main frame -->
+    <rect x="42" y="48" width="48" height="28" rx="4" ry="4" 
+          fill="none" stroke="url(#rectFrameGrad)" stroke-width="3"/>
+    
+    <!-- Inner rim -->
+    <rect x="44" y="50" width="44" height="24" rx="3" ry="3" 
+          fill="none" stroke="#ACCESSORY_SECONDARY" stroke-width="0.5" opacity="0.4"/>
+    
+    <!-- Top frame highlight -->
+    <path d="M46 49 L86 49" stroke="white" stroke-width="0.6" opacity="0.25"/>
+  </g>
+
+  <!-- RIGHT FRAME -->
+  <g id="rightRectFrame">
+    <!-- Main frame -->
+    <rect x="110" y="48" width="48" height="28" rx="4" ry="4" 
+          fill="none" stroke="url(#rectFrameGrad)" stroke-width="3"/>
+    
+    <!-- Inner rim -->
+    <rect x="112" y="50" width="44" height="24" rx="3" ry="3" 
+          fill="none" stroke="#ACCESSORY_SECONDARY" stroke-width="0.5" opacity="0.4"/>
+    
+    <!-- Top frame highlight -->
+    <path d="M114 49 L154 49" stroke="white" stroke-width="0.6" opacity="0.25"/>
+  </g>
+
+  <!-- BRIDGE -->
+  <g id="rectBridge">
+    <!-- Main bridge -->
+    <path d="M90 58 L110 58" 
+          stroke="url(#rectFrameGrad)" stroke-width="3" stroke-linecap="round"/>
+    
+    <!-- Bridge keyhole detail -->
+    <path d="M96 55 Q100 52 104 55" 
+          stroke="#ACCESSORY_PRIMARY" stroke-width="2" fill="none"/>
+    
+    <!-- Nose pads -->
+    <ellipse cx="94" cy="68" rx="4" ry="2" fill="#ACCESSORY_PRIMARY" opacity="0.6"/>
+    <path d="M94 68 L92 72" stroke="#ACCESSORY_SECONDARY" stroke-width="1" opacity="0.5"/>
+    <ellipse cx="106" cy="68" rx="4" ry="2" fill="#ACCESSORY_PRIMARY" opacity="0.6"/>
+    <path d="M106 68 L108 72" stroke="#ACCESSORY_SECONDARY" stroke-width="1" opacity="0.5"/>
+  </g>
+
+  <!-- TEMPLES -->
+  <g id="rectTemples">
+    <!-- Left temple arm -->
+    <path d="M42 52 L38 52 Q30 52 26 56 Q22 62 22 72" 
+          fill="none" stroke="url(#rectFrameGrad)" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <!-- Left temple thickness -->
+    <path d="M38 53 L30 53" 
+          stroke="#ACCESSORY_PRIMARY" stroke-width="4" opacity="0.3"/>
+    
+    <!-- Hinge left -->
+    <circle cx="42" cy="52" r="2.5" fill="#ACCESSORY_PRIMARY"/>
+    <circle cx="42" cy="52" r="1" fill="#ACCESSORY_SECONDARY" opacity="0.6"/>
+    
+    <!-- Right temple arm -->
+    <path d="M158 52 L162 52 Q170 52 174 56 Q178 62 178 72" 
+          fill="none" stroke="url(#rectFrameGrad)" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <!-- Right temple thickness -->
+    <path d="M162 53 L170 53" 
+          stroke="#ACCESSORY_PRIMARY" stroke-width="4" opacity="0.3"/>
+    
+    <!-- Hinge right -->
+    <circle cx="158" cy="52" r="2.5" fill="#ACCESSORY_PRIMARY"/>
+    <circle cx="158" cy="52" r="1" fill="#ACCESSORY_SECONDARY" opacity="0.6"/>
+  </g>
+
+  <!-- FRAME SHADOWS -->
+  <g id="rectShadows">
+    <!-- Left shadow -->
+    <rect x="44" y="78" width="44" height="4" rx="2" fill="#000000" opacity="0.04"/>
+    
+    <!-- Right shadow -->
+    <rect x="112" y="78" width="44" height="4" rx="2" fill="#000000" opacity="0.04"/>
+  </g>
+
+  <!-- FRAME DETAIL -->
+  <g id="frameDetails">
+    <!-- Brand logo hint left -->
+    <rect x="75" y="72" width="8" height="2" rx="1" fill="#ACCESSORY_SECONDARY" opacity="0.4"/>
+    
+    <!-- Brand logo hint right -->
+    <rect x="117" y="72" width="8" height="2" rx="1" fill="#ACCESSORY_SECONDARY" opacity="0.4"/>
+  </g>
+
+</svg>

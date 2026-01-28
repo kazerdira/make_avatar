@@ -1,0 +1,148 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 
+    Eyebrows 02 - Bold Thick Eyebrows
+    Designed for avatar_maker package
+    Uses color placeholder: #EYEBROW
+  -->
+
+  <defs>
+    <!-- Thick brow gradient left -->
+    <linearGradient id="thickBrowL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EYEBROW" stop-opacity="0.5"/>
+      <stop offset="15%" stop-color="#EYEBROW" stop-opacity="1"/>
+      <stop offset="85%" stop-color="#EYEBROW" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#EYEBROW" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <!-- Thick brow gradient right -->
+    <linearGradient id="thickBrowR" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#EYEBROW" stop-opacity="0.5"/>
+      <stop offset="15%" stop-color="#EYEBROW" stop-opacity="1"/>
+      <stop offset="85%" stop-color="#EYEBROW" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#EYEBROW" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+
+  <!-- LEFT EYEBROW - THICK -->
+  <g id="leftEyebrowThick">
+    <!-- Main thick shape -->
+    <path d="M36 44 
+             Q40 34 52 30 
+             Q65 28 78 32 
+             Q88 36 92 42 
+             Q88 45 82 46 
+             Q70 44 58 43 
+             Q48 43 42 46 
+             Q38 47 36 44" 
+          fill="url(#thickBrowL)"/>
+    
+    <!-- Dense hair strokes layer 1 -->
+    <g stroke="#EYEBROW" stroke-width="1.2" fill="none" opacity="0.8" stroke-linecap="round">
+      <path d="M40 43 Q42 38 46 34"/>
+      <path d="M44 43 Q46 37 50 33"/>
+      <path d="M48 42 Q50 36 54 32"/>
+      <path d="M52 42 Q54 36 58 31"/>
+      <path d="M56 41 Q58 35 62 31"/>
+      <path d="M60 41 Q62 35 66 31"/>
+      <path d="M64 41 Q66 36 70 32"/>
+      <path d="M68 42 Q70 37 74 34"/>
+      <path d="M72 42 Q74 38 78 36"/>
+      <path d="M76 43 Q78 39 82 38"/>
+      <path d="M80 44 Q82 40 86 40"/>
+      <path d="M84 45 Q86 42 88 41"/>
+    </g>
+    
+    <!-- Hair strokes layer 2 (denser) -->
+    <g stroke="#EYEBROW" stroke-width="0.8" fill="none" opacity="0.6" stroke-linecap="round">
+      <path d="M42 44 Q44 39 47 36"/>
+      <path d="M46 43 Q48 38 51 35"/>
+      <path d="M50 42 Q52 37 55 33"/>
+      <path d="M54 42 Q56 36 59 33"/>
+      <path d="M58 41 Q60 36 63 32"/>
+      <path d="M62 41 Q64 36 67 33"/>
+      <path d="M66 42 Q68 37 71 34"/>
+      <path d="M70 42 Q72 38 75 36"/>
+      <path d="M74 43 Q76 39 79 38"/>
+      <path d="M78 44 Q80 41 83 40"/>
+      <path d="M82 45 Q84 42 87 42"/>
+    </g>
+    
+    <!-- Top edge detail -->
+    <g stroke="#EYEBROW" stroke-width="0.6" fill="none" opacity="0.5" stroke-linecap="round">
+      <path d="M45 36 Q47 33 50 31"/>
+      <path d="M53 34 Q55 31 58 30"/>
+      <path d="M61 32 Q63 29 66 29"/>
+      <path d="M69 32 Q71 30 74 30"/>
+      <path d="M77 34 Q79 32 82 32"/>
+    </g>
+    
+    <!-- Highlight streak -->
+    <path d="M50 33 Q62 29 75 33" stroke="white" stroke-width="0.6" fill="none" opacity="0.12"/>
+    
+    <!-- Brow bone shadow -->
+    <path d="M40 48 Q55 51 72 50 Q85 48 90 46" 
+          stroke="#SKIN_SHADOW" stroke-width="1.5" fill="none" opacity="0.25"/>
+  </g>
+
+  <!-- RIGHT EYEBROW - THICK -->
+  <g id="rightEyebrowThick">
+    <!-- Main thick shape -->
+    <path d="M164 44 
+             Q160 34 148 30 
+             Q135 28 122 32 
+             Q112 36 108 42 
+             Q112 45 118 46 
+             Q130 44 142 43 
+             Q152 43 158 46 
+             Q162 47 164 44" 
+          fill="url(#thickBrowR)"/>
+    
+    <!-- Dense hair strokes -->
+    <g stroke="#EYEBROW" stroke-width="1.2" fill="none" opacity="0.8" stroke-linecap="round">
+      <path d="M160 43 Q158 38 154 34"/>
+      <path d="M156 43 Q154 37 150 33"/>
+      <path d="M152 42 Q150 36 146 32"/>
+      <path d="M148 42 Q146 36 142 31"/>
+      <path d="M144 41 Q142 35 138 31"/>
+      <path d="M140 41 Q138 35 134 31"/>
+      <path d="M136 41 Q134 36 130 32"/>
+      <path d="M132 42 Q130 37 126 34"/>
+      <path d="M128 42 Q126 38 122 36"/>
+      <path d="M124 43 Q122 39 118 38"/>
+      <path d="M120 44 Q118 40 114 40"/>
+      <path d="M116 45 Q114 42 112 41"/>
+    </g>
+    
+    <!-- Layer 2 -->
+    <g stroke="#EYEBROW" stroke-width="0.8" fill="none" opacity="0.6" stroke-linecap="round">
+      <path d="M158 44 Q156 39 153 36"/>
+      <path d="M154 43 Q152 38 149 35"/>
+      <path d="M150 42 Q148 37 145 33"/>
+      <path d="M146 42 Q144 36 141 33"/>
+      <path d="M142 41 Q140 36 137 32"/>
+      <path d="M138 41 Q136 36 133 33"/>
+      <path d="M134 42 Q132 37 129 34"/>
+      <path d="M130 42 Q128 38 125 36"/>
+      <path d="M126 43 Q124 39 121 38"/>
+      <path d="M122 44 Q120 41 117 40"/>
+      <path d="M118 45 Q116 42 113 42"/>
+    </g>
+    
+    <!-- Top edge -->
+    <g stroke="#EYEBROW" stroke-width="0.6" fill="none" opacity="0.5" stroke-linecap="round">
+      <path d="M155 36 Q153 33 150 31"/>
+      <path d="M147 34 Q145 31 142 30"/>
+      <path d="M139 32 Q137 29 134 29"/>
+      <path d="M131 32 Q129 30 126 30"/>
+      <path d="M123 34 Q121 32 118 32"/>
+    </g>
+    
+    <!-- Highlight -->
+    <path d="M150 33 Q138 29 125 33" stroke="white" stroke-width="0.6" fill="none" opacity="0.12"/>
+    
+    <!-- Shadow -->
+    <path d="M160 48 Q145 51 128 50 Q115 48 110 46" 
+          stroke="#SKIN_SHADOW" stroke-width="1.5" fill="none" opacity="0.25"/>
+  </g>
+
+</svg>

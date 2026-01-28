@@ -1,0 +1,176 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 
+    Face 02 - Realistic Round Face
+    Designed for avatar_maker package
+    Uses color placeholders: #SKIN, #SKIN_SHADOW
+  -->
+
+  <defs>
+    <!-- Main skin gradient - rounder, softer -->
+    <radialGradient id="faceRoundGrad" cx="50%" cy="38%" r="58%" fx="50%" fy="32%">
+      <stop offset="0%" stop-color="#SKIN"/>
+      <stop offset="70%" stop-color="#SKIN"/>
+      <stop offset="100%" stop-color="#SKIN_SHADOW"/>
+    </radialGradient>
+
+    <!-- Forehead glow -->
+    <radialGradient id="foreheadGlow" cx="50%" cy="25%" r="45%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Cheek warmth left -->
+    <radialGradient id="cheekWarmL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffaaaa" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ffaaaa" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Cheek warmth right -->
+    <radialGradient id="cheekWarmR" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffaaaa" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ffaaaa" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Side shadow left -->
+    <linearGradient id="sideShadowL" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#SKIN_SHADOW" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#SKIN_SHADOW" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Side shadow right -->
+    <linearGradient id="sideShadowR" x1="100%" y1="50%" x2="0%" y2="50%">
+      <stop offset="0%" stop-color="#SKIN_SHADOW" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#SKIN_SHADOW" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Chin bottom shadow -->
+    <linearGradient id="chinBottomShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#SKIN_SHADOW" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#SKIN_SHADOW" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#SKIN_SHADOW" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <!-- Neck gradient -->
+    <linearGradient id="neckGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#SKIN_SHADOW" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#SKIN" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#SKIN" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- NECK -->
+  <g id="neck">
+    <!-- Neck cylinder -->
+    <path d="M78 130 
+             L72 165 
+             Q75 175 85 180 
+             L115 180 
+             Q125 175 128 165 
+             L122 130" 
+          fill="#SKIN"/>
+    
+    <!-- Neck center shadow -->
+    <path d="M78 130 
+             L75 150 
+             Q100 140 125 150 
+             L122 130 
+             Q100 140 78 130" 
+          fill="url(#neckGrad)"/>
+    
+    <!-- Neck left contour -->
+    <path d="M72 145 Q70 160 75 175 L80 175 Q78 160 78 145" 
+          fill="#SKIN_SHADOW" opacity="0.25"/>
+    
+    <!-- Neck right contour -->
+    <path d="M128 145 Q130 160 125 175 L120 175 Q122 160 122 145" 
+          fill="#SKIN_SHADOW" opacity="0.25"/>
+    
+    <!-- Neck highlight center -->
+    <ellipse cx="100" cy="155" rx="12" ry="20" fill="white" opacity="0.06"/>
+  </g>
+
+  <!-- MAIN FACE - Rounder shape -->
+  <g id="faceShape">
+    <!-- Face base - round/soft -->
+    <ellipse cx="100" cy="72" rx="52" ry="56" fill="url(#faceRoundGrad)"/>
+    
+    <!-- Fuller cheeks -->
+    <ellipse cx="60" cy="85" rx="20" ry="22" fill="#SKIN"/>
+    <ellipse cx="140" cy="85" rx="20" ry="22" fill="#SKIN"/>
+    
+    <!-- Soft chin -->
+    <ellipse cx="100" cy="125" rx="28" ry="15" fill="#SKIN"/>
+  </g>
+
+  <!-- SHADOWS -->
+  <g id="shadows">
+    <!-- Left side shadow -->
+    <ellipse cx="48" cy="70" rx="12" ry="35" fill="url(#sideShadowL)"/>
+    
+    <!-- Right side shadow -->
+    <ellipse cx="152" cy="70" rx="12" ry="35" fill="url(#sideShadowR)"/>
+    
+    <!-- Under chin shadow -->
+    <ellipse cx="100" cy="135" rx="35" ry="12" fill="url(#chinBottomShadow)"/>
+    
+    <!-- Eye socket shadows -->
+    <ellipse cx="68" cy="62" rx="18" ry="8" fill="#SKIN_SHADOW" opacity="0.08"/>
+    <ellipse cx="132" cy="62" rx="18" ry="8" fill="#SKIN_SHADOW" opacity="0.08"/>
+    
+    <!-- Nose side shadows hint -->
+    <ellipse cx="88" cy="85" rx="5" ry="12" fill="#SKIN_SHADOW" opacity="0.1"/>
+    <ellipse cx="112" cy="85" rx="5" ry="12" fill="#SKIN_SHADOW" opacity="0.1"/>
+    
+    <!-- Jawline definition left -->
+    <path d="M48 95 Q50 110 60 120 Q70 128 78 130 L75 125 Q60 118 55 105 Q50 95 48 95" 
+          fill="#SKIN_SHADOW" opacity="0.2"/>
+    
+    <!-- Jawline definition right -->
+    <path d="M152 95 Q150 110 140 120 Q130 128 122 130 L125 125 Q140 118 145 105 Q150 95 152 95" 
+          fill="#SKIN_SHADOW" opacity="0.2"/>
+  </g>
+
+  <!-- HIGHLIGHTS -->
+  <g id="highlights">
+    <!-- Forehead glow -->
+    <ellipse cx="100" cy="32" rx="38" ry="22" fill="url(#foreheadGlow)"/>
+    
+    <!-- Nose bridge -->
+    <ellipse cx="100" cy="68" rx="6" ry="22" fill="white" opacity="0.08"/>
+    
+    <!-- Cheekbone left -->
+    <ellipse cx="55" cy="78" rx="14" ry="10" fill="white" opacity="0.12"/>
+    
+    <!-- Cheekbone right -->
+    <ellipse cx="145" cy="78" rx="14" ry="10" fill="white" opacity="0.12"/>
+    
+    <!-- Philtrum area -->
+    <ellipse cx="100" cy="102" rx="4" ry="6" fill="white" opacity="0.05"/>
+    
+    <!-- Chin highlight -->
+    <ellipse cx="100" cy="128" rx="10" ry="5" fill="white" opacity="0.1"/>
+  </g>
+
+  <!-- CHEEK BLUSH/WARMTH -->
+  <g id="cheekWarmth">
+    <!-- Left cheek -->
+    <ellipse cx="52" cy="92" rx="20" ry="14" fill="url(#cheekWarmL)"/>
+    
+    <!-- Right cheek -->
+    <ellipse cx="148" cy="92" rx="20" ry="14" fill="url(#cheekWarmR)"/>
+  </g>
+
+  <!-- EARS -->
+  <g id="ears">
+    <!-- Left ear -->
+    <ellipse cx="45" cy="72" rx="7" ry="14" fill="#SKIN"/>
+    <ellipse cx="45" cy="72" rx="5" ry="10" fill="#SKIN_SHADOW" opacity="0.25"/>
+    <ellipse cx="44" cy="72" rx="2" ry="5" fill="#SKIN_SHADOW" opacity="0.3"/>
+    
+    <!-- Right ear -->
+    <ellipse cx="155" cy="72" rx="7" ry="14" fill="#SKIN"/>
+    <ellipse cx="155" cy="72" rx="5" ry="10" fill="#SKIN_SHADOW" opacity="0.25"/>
+    <ellipse cx="156" cy="72" rx="2" ry="5" fill="#SKIN_SHADOW" opacity="0.3"/>
+  </g>
+
+</svg>

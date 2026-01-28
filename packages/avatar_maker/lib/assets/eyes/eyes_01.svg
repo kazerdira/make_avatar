@@ -1,0 +1,68 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <!-- Sclera gradient -->
+    <radialGradient id="scleraGrad" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#EYE_WHITE"/>
+      <stop offset="100%" stop-color="#e6e6e6"/>
+    </radialGradient>
+
+    <!-- Iris gradient - using our color placeholders -->
+    <radialGradient id="irisGrad" cx="45%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#EYE_PRIMARY"/>
+      <stop offset="70%" stop-color="#EYE_SECONDARY"/>
+      <stop offset="100%" stop-color="#0e2f55"/>
+    </radialGradient>
+
+    <!-- Pupil gradient -->
+    <radialGradient id="pupilGrad">
+      <stop offset="0%" stop-color="#000"/>
+      <stop offset="100%" stop-color="#111"/>
+    </radialGradient>
+  </defs>
+
+  <!-- LEFT EYE -->
+  <g>
+    <!-- sclera -->
+    <ellipse cx="65" cy="60" rx="18" ry="14" fill="url(#scleraGrad)"/>
+
+    <!-- iris -->
+    <circle cx="66" cy="61" r="9" fill="url(#irisGrad)"/>
+
+    <!-- limbal ring -->
+    <circle cx="66" cy="61" r="9" fill="none" stroke="#EYE_SECONDARY" stroke-width="1"/>
+
+    <!-- pupil -->
+    <circle cx="67" cy="62" r="3.5" fill="url(#pupilGrad)"/>
+
+    <!-- highlight -->
+    <circle cx="70" cy="57" r="2.2" fill="white" opacity="0.85"/>
+    <circle cx="72" cy="59" r="1" fill="white" opacity="0.4"/>
+
+    <!-- subtle shadow -->
+    <ellipse cx="65" cy="62" rx="16" ry="12" fill="black" opacity="0.05"/>
+  </g>
+
+  <!-- RIGHT EYE -->
+  <g>
+    <!-- sclera -->
+    <ellipse cx="135" cy="60" rx="18" ry="14" fill="url(#scleraGrad)"/>
+
+    <!-- iris -->
+    <circle cx="134" cy="61" r="9" fill="url(#irisGrad)"/>
+
+    <!-- limbal ring -->
+    <circle cx="134" cy="61" r="9" fill="none" stroke="#EYE_SECONDARY" stroke-width="1"/>
+
+    <!-- pupil -->
+    <circle cx="133" cy="62" r="3.5" fill="url(#pupilGrad)"/>
+
+    <!-- highlight -->
+    <circle cx="138" cy="57" r="2.2" fill="white" opacity="0.85"/>
+    <circle cx="140" cy="59" r="1" fill="white" opacity="0.4"/>
+
+    <!-- subtle shadow -->
+    <ellipse cx="135" cy="62" rx="16" ry="12" fill="black" opacity="0.05"/>
+  </g>
+
+</svg>

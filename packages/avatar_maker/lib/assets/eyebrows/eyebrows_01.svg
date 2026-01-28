@@ -1,0 +1,124 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 
+    Eyebrows 01 - Natural Arched Eyebrows
+    Designed for avatar_maker package
+    Uses color placeholder: #EYEBROW
+  -->
+
+  <defs>
+    <!-- Eyebrow gradient for depth -->
+    <linearGradient id="browGradL1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EYEBROW" stop-opacity="0.6"/>
+      <stop offset="20%" stop-color="#EYEBROW" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#EYEBROW" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#EYEBROW" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <linearGradient id="browGradR1" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#EYEBROW" stop-opacity="0.6"/>
+      <stop offset="20%" stop-color="#EYEBROW" stop-opacity="1"/>
+      <stop offset="80%" stop-color="#EYEBROW" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#EYEBROW" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <!-- Vertical gradient for 3D -->
+    <linearGradient id="browDepth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EYEBROW" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#EYEBROW" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#EYEBROW" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- LEFT EYEBROW -->
+  <g id="leftEyebrow">
+    <!-- Main brow shape -->
+    <path d="M38 42 
+             Q42 36 50 34 
+             Q60 32 70 34 
+             Q80 36 88 40 
+             Q85 42 80 42 
+             Q70 40 60 39 
+             Q50 38 45 40 
+             Q40 43 38 42" 
+          fill="url(#browGradL1)"/>
+    
+    <!-- Hair texture strokes - inner -->
+    <g stroke="#EYEBROW" stroke-width="0.8" fill="none" opacity="0.7" stroke-linecap="round">
+      <path d="M42 40 Q44 37 46 35"/>
+      <path d="M46 39 Q48 36 50 34"/>
+      <path d="M50 38 Q52 35 54 34"/>
+      <path d="M54 38 Q56 35 58 33"/>
+      <path d="M58 37 Q60 34 62 33"/>
+      <path d="M62 37 Q64 35 66 34"/>
+      <path d="M66 38 Q68 36 70 35"/>
+      <path d="M70 38 Q72 36 74 36"/>
+      <path d="M74 39 Q76 37 78 37"/>
+      <path d="M78 40 Q80 38 82 38"/>
+      <path d="M82 41 Q84 39 85 39"/>
+    </g>
+    
+    <!-- Hair texture - outer detail -->
+    <g stroke="#EYEBROW" stroke-width="0.5" fill="none" opacity="0.5" stroke-linecap="round">
+      <path d="M40 41 Q41 39 43 37"/>
+      <path d="M48 40 Q49 37 51 36"/>
+      <path d="M56 39 Q57 36 59 35"/>
+      <path d="M64 38 Q65 36 67 35"/>
+      <path d="M72 39 Q73 37 75 37"/>
+      <path d="M80 40 Q81 39 83 39"/>
+    </g>
+    
+    <!-- Subtle highlight on arch -->
+    <path d="M55 35 Q62 33 70 35" stroke="white" stroke-width="0.5" fill="none" opacity="0.15"/>
+    
+    <!-- Brow bone shadow hint below -->
+    <path d="M45 44 Q55 46 70 45 Q80 44 85 43" 
+          stroke="#SKIN_SHADOW" stroke-width="1" fill="none" opacity="0.2"/>
+  </g>
+
+  <!-- RIGHT EYEBROW -->
+  <g id="rightEyebrow">
+    <!-- Main brow shape (mirrored) -->
+    <path d="M162 42 
+             Q158 36 150 34 
+             Q140 32 130 34 
+             Q120 36 112 40 
+             Q115 42 120 42 
+             Q130 40 140 39 
+             Q150 38 155 40 
+             Q160 43 162 42" 
+          fill="url(#browGradR1)"/>
+    
+    <!-- Hair texture strokes -->
+    <g stroke="#EYEBROW" stroke-width="0.8" fill="none" opacity="0.7" stroke-linecap="round">
+      <path d="M158 40 Q156 37 154 35"/>
+      <path d="M154 39 Q152 36 150 34"/>
+      <path d="M150 38 Q148 35 146 34"/>
+      <path d="M146 38 Q144 35 142 33"/>
+      <path d="M142 37 Q140 34 138 33"/>
+      <path d="M138 37 Q136 35 134 34"/>
+      <path d="M134 38 Q132 36 130 35"/>
+      <path d="M130 38 Q128 36 126 36"/>
+      <path d="M126 39 Q124 37 122 37"/>
+      <path d="M122 40 Q120 38 118 38"/>
+      <path d="M118 41 Q116 39 115 39"/>
+    </g>
+    
+    <!-- Hair texture - outer -->
+    <g stroke="#EYEBROW" stroke-width="0.5" fill="none" opacity="0.5" stroke-linecap="round">
+      <path d="M160 41 Q159 39 157 37"/>
+      <path d="M152 40 Q151 37 149 36"/>
+      <path d="M144 39 Q143 36 141 35"/>
+      <path d="M136 38 Q135 36 133 35"/>
+      <path d="M128 39 Q127 37 125 37"/>
+      <path d="M120 40 Q119 39 117 39"/>
+    </g>
+    
+    <!-- Arch highlight -->
+    <path d="M145 35 Q138 33 130 35" stroke="white" stroke-width="0.5" fill="none" opacity="0.15"/>
+    
+    <!-- Shadow below -->
+    <path d="M155 44 Q145 46 130 45 Q120 44 115 43" 
+          stroke="#SKIN_SHADOW" stroke-width="1" fill="none" opacity="0.2"/>
+  </g>
+
+</svg>

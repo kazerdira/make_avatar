@@ -1,0 +1,144 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 
+    Shirt 01 - Crew Neck T-Shirt
+    Designed for avatar_maker package
+    Uses color placeholders: #CLOTHES_PRIMARY, #CLOTHES_SECONDARY
+  -->
+
+  <defs>
+    <!-- Main fabric gradient -->
+    <linearGradient id="shirtGrad1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#CLOTHES_PRIMARY"/>
+      <stop offset="100%" stop-color="#CLOTHES_SECONDARY"/>
+    </linearGradient>
+
+    <!-- Left shoulder shadow -->
+    <linearGradient id="shoulderShadowL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#CLOTHES_SECONDARY"/>
+      <stop offset="100%" stop-color="#CLOTHES_SECONDARY" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Right shoulder shadow -->
+    <linearGradient id="shoulderShadowR" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#CLOTHES_SECONDARY"/>
+      <stop offset="100%" stop-color="#CLOTHES_SECONDARY" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Collar shadow -->
+    <radialGradient id="collarShadow1" cx="50%" cy="0%" r="100%">
+      <stop offset="0%" stop-color="#CLOTHES_SECONDARY" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#CLOTHES_SECONDARY" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- MAIN SHIRT BODY -->
+  <g id="shirtBody">
+    <!-- Shirt base shape -->
+    <path d="M25 200 
+             L25 175 
+             Q25 165 35 158 
+             L55 152 
+             Q70 148 80 150 
+             L80 145 
+             Q85 140 100 140 
+             Q115 140 120 145 
+             L120 150 
+             Q130 148 145 152 
+             L165 158 
+             Q175 165 175 175 
+             L175 200 
+             Z" 
+          fill="url(#shirtGrad1)"/>
+  </g>
+
+  <!-- COLLAR -->
+  <g id="collar">
+    <!-- Collar opening -->
+    <path d="M80 145 
+             Q85 152 100 155 
+             Q115 152 120 145" 
+          fill="none" stroke="#CLOTHES_SECONDARY" stroke-width="3" stroke-linecap="round"/>
+    
+    <!-- Collar inner shadow -->
+    <ellipse cx="100" cy="148" rx="18" ry="8" fill="url(#collarShadow1)"/>
+    
+    <!-- Collar rim -->
+    <path d="M78 144 Q100 158 122 144" 
+          fill="none" stroke="#CLOTHES_SECONDARY" stroke-width="1.5" opacity="0.4"/>
+    
+    <!-- Collar edge highlight -->
+    <path d="M82 143 Q100 150 118 143" 
+          stroke="white" stroke-width="0.5" fill="none" opacity="0.15"/>
+  </g>
+
+  <!-- SHOULDERS AND SLEEVES -->
+  <g id="shoulders">
+    <!-- Left shoulder cap -->
+    <path d="M25 175 
+             Q25 165 35 158 
+             L55 152 
+             Q45 160 35 168 
+             Q28 172 25 175" 
+          fill="url(#shoulderShadowL)" opacity="0.5"/>
+    
+    <!-- Right shoulder cap -->
+    <path d="M175 175 
+             Q175 165 165 158 
+             L145 152 
+             Q155 160 165 168 
+             Q172 172 175 175" 
+          fill="url(#shoulderShadowR)" opacity="0.5"/>
+    
+    <!-- Left sleeve edge -->
+    <path d="M25 175 Q30 172 35 168" 
+          stroke="#CLOTHES_SECONDARY" stroke-width="2" fill="none" opacity="0.4"/>
+    
+    <!-- Right sleeve edge -->
+    <path d="M175 175 Q170 172 165 168" 
+          stroke="#CLOTHES_SECONDARY" stroke-width="2" fill="none" opacity="0.4"/>
+  </g>
+
+  <!-- FABRIC FOLDS -->
+  <g id="fabricFolds" stroke="#CLOTHES_SECONDARY" fill="none" opacity="0.25">
+    <!-- Center vertical fold -->
+    <path d="M100 160 L100 200" stroke-width="1.5"/>
+    
+    <!-- Left folds -->
+    <path d="M60 165 Q55 180 60 200" stroke-width="1"/>
+    <path d="M75 160 Q70 178 75 200" stroke-width="0.8"/>
+    
+    <!-- Right folds -->
+    <path d="M140 165 Q145 180 140 200" stroke-width="1"/>
+    <path d="M125 160 Q130 178 125 200" stroke-width="0.8"/>
+    
+    <!-- Shoulder folds -->
+    <path d="M50 155 Q55 165 50 175" stroke-width="0.8"/>
+    <path d="M150 155 Q145 165 150 175" stroke-width="0.8"/>
+  </g>
+
+  <!-- HIGHLIGHTS -->
+  <g id="shirtHighlights">
+    <!-- Chest highlight left -->
+    <ellipse cx="70" cy="170" rx="15" ry="12" fill="white" opacity="0.05"/>
+    
+    <!-- Chest highlight right -->
+    <ellipse cx="130" cy="170" rx="15" ry="12" fill="white" opacity="0.05"/>
+    
+    <!-- Shoulder highlight left -->
+    <path d="M40 158 Q50 155 60 158" stroke="white" stroke-width="1" fill="none" opacity="0.1"/>
+    
+    <!-- Shoulder highlight right -->
+    <path d="M140 158 Q150 155 160 158" stroke="white" stroke-width="1" fill="none" opacity="0.1"/>
+  </g>
+
+  <!-- SEAM DETAILS -->
+  <g id="seamDetails" stroke="#CLOTHES_SECONDARY" fill="none" opacity="0.2">
+    <!-- Shoulder seams -->
+    <path d="M55 152 Q65 150 80 150" stroke-width="0.5" stroke-dasharray="2,2"/>
+    <path d="M145 152 Q135 150 120 150" stroke-width="0.5" stroke-dasharray="2,2"/>
+    
+    <!-- Collar seam -->
+    <path d="M80 145 Q90 142 100 142 Q110 142 120 145" stroke-width="0.5"/>
+  </g>
+
+</svg>

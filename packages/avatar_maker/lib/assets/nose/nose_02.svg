@@ -1,0 +1,150 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 
+    Nose 02 - Broader/Wider Nose Style
+    Designed for avatar_maker package
+    Uses color placeholders: #SKIN, #SKIN_SHADOW
+  -->
+
+  <defs>
+    <!-- Bridge highlight -->
+    <linearGradient id="wideBridgeHL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="white" stop-opacity="0"/>
+      <stop offset="50%" stop-color="white" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Side shadow L -->
+    <linearGradient id="wideShadowL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#SKIN_SHADOW" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#SKIN_SHADOW" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Side shadow R -->
+    <linearGradient id="wideShadowR" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#SKIN_SHADOW" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#SKIN_SHADOW" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Nostril deep gradient -->
+    <radialGradient id="wideNostrilGrad" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#SKIN_SHADOW"/>
+      <stop offset="60%" stop-color="#SKIN_SHADOW" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#SKIN_SHADOW" stop-opacity="0.3"/>
+    </radialGradient>
+  </defs>
+
+  <!-- NOSE BRIDGE - WIDER -->
+  <g id="wideBridge">
+    <!-- Bridge shape -->
+    <path d="M94 50 
+             Q92 60 90 72 
+             Q88 80 86 86 
+             L100 86 
+             L114 86 
+             Q112 80 110 72 
+             Q108 60 106 50" 
+          fill="#SKIN" opacity="0.1"/>
+    
+    <!-- Left side shadow -->
+    <path d="M88 52 Q86 65 84 80 L90 84 Q91 70 92 55" 
+          fill="url(#wideShadowL)"/>
+    
+    <!-- Right side shadow -->
+    <path d="M112 52 Q114 65 116 80 L110 84 Q109 70 108 55" 
+          fill="url(#wideShadowR)"/>
+    
+    <!-- Center highlight -->
+    <path d="M96 50 L94 78 L100 82 L106 78 L104 50" 
+          fill="url(#wideBridgeHL)"/>
+  </g>
+
+  <!-- NOSE TIP - WIDER/ROUNDER -->
+  <g id="wideTip">
+    <!-- Main ball - larger -->
+    <ellipse cx="100" cy="90" rx="16" ry="10" fill="#SKIN" opacity="0.35"/>
+    
+    <!-- Top highlight -->
+    <ellipse cx="100" cy="86" rx="8" ry="4" fill="white" opacity="0.12"/>
+    
+    <!-- Tip shape -->
+    <path d="M86 86 
+             Q80 92 84 100 
+             Q92 108 100 108 
+             Q108 108 116 100 
+             Q120 92 114 86" 
+          fill="#SKIN" opacity="0.2"/>
+    
+    <!-- Center highlight -->
+    <ellipse cx="100" cy="90" rx="7" ry="4" fill="white" opacity="0.15"/>
+    
+    <!-- Bottom curve shadow -->
+    <path d="M82 98 Q90 108 100 108 Q110 108 118 98" 
+          stroke="#SKIN_SHADOW" stroke-width="1.8" fill="none" opacity="0.3"/>
+  </g>
+
+  <!-- NOSTRILS - LARGER -->
+  <g id="wideNostrils">
+    <!-- Left nostril -->
+    <ellipse cx="88" cy="97" rx="7" ry="4.5" fill="url(#wideNostrilGrad)" opacity="0.7"/>
+    <ellipse cx="88" cy="97" rx="4.5" ry="3" fill="#SKIN_SHADOW" opacity="0.5"/>
+    
+    <!-- Left rim -->
+    <path d="M82 94 Q86 93 92 94" stroke="white" stroke-width="0.5" fill="none" opacity="0.1"/>
+    
+    <!-- Right nostril -->
+    <ellipse cx="112" cy="97" rx="7" ry="4.5" fill="url(#wideNostrilGrad)" opacity="0.7"/>
+    <ellipse cx="112" cy="97" rx="4.5" ry="3" fill="#SKIN_SHADOW" opacity="0.5"/>
+    
+    <!-- Right rim -->
+    <path d="M106 94 Q110 93 118 94" stroke="white" stroke-width="0.5" fill="none" opacity="0.1"/>
+    
+    <!-- Septum -->
+    <path d="M96 96 L100 102 L104 96" stroke="#SKIN_SHADOW" stroke-width="0.8" fill="none" opacity="0.35"/>
+    
+    <!-- Columella (septum exterior) -->
+    <ellipse cx="100" cy="100" rx="4" ry="5" fill="#SKIN" opacity="0.2"/>
+  </g>
+
+  <!-- NOSE WINGS - FLARED -->
+  <g id="wideWings">
+    <!-- Left wing -->
+    <path d="M78 92 
+             Q74 96 74 102 
+             Q76 108 84 105 
+             Q90 102 90 97" 
+          fill="#SKIN" opacity="0.3"/>
+    
+    <!-- Left shadow -->
+    <path d="M76 93 Q74 98 76 105" 
+          stroke="#SKIN_SHADOW" stroke-width="1.2" fill="none" opacity="0.35"/>
+    
+    <!-- Left highlight -->
+    <path d="M80 94 Q78 97 79 101" stroke="white" stroke-width="0.6" fill="none" opacity="0.1"/>
+    
+    <!-- Right wing -->
+    <path d="M122 92 
+             Q126 96 126 102 
+             Q124 108 116 105 
+             Q110 102 110 97" 
+          fill="#SKIN" opacity="0.3"/>
+    
+    <!-- Right shadow -->
+    <path d="M124 93 Q126 98 124 105" 
+          stroke="#SKIN_SHADOW" stroke-width="1.2" fill="none" opacity="0.35"/>
+    
+    <!-- Right highlight -->
+    <path d="M120 94 Q122 97 121 101" stroke="white" stroke-width="0.6" fill="none" opacity="0.1"/>
+  </g>
+
+  <!-- NASOLABIAL FOLDS -->
+  <g id="wideFolds">
+    <!-- Left fold -->
+    <path d="M76 106 Q72 115 70 128" 
+          stroke="#SKIN_SHADOW" stroke-width="1" fill="none" opacity="0.18"/>
+    
+    <!-- Right fold -->
+    <path d="M124 106 Q128 115 130 128" 
+          stroke="#SKIN_SHADOW" stroke-width="1" fill="none" opacity="0.18"/>
+  </g>
+
+</svg>

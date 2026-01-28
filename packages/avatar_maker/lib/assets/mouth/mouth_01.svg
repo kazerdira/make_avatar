@@ -1,0 +1,138 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 
+    Mouth 01 - Natural Closed Smile
+    Designed for avatar_maker package
+    Uses color placeholders: #MOUTH, #MOUTH_SECONDARY
+  -->
+
+  <defs>
+    <!-- Upper lip gradient -->
+    <linearGradient id="upperLipGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#MOUTH" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#MOUTH_SECONDARY"/>
+    </linearGradient>
+
+    <!-- Lower lip gradient -->
+    <linearGradient id="lowerLipGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#MOUTH"/>
+      <stop offset="50%" stop-color="#MOUTH"/>
+      <stop offset="100%" stop-color="#MOUTH_SECONDARY"/>
+    </linearGradient>
+
+    <!-- Lip highlight -->
+    <radialGradient id="lipHighlight" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="white" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- UPPER LIP -->
+  <g id="upperLip">
+    <!-- Main upper lip shape -->
+    <path d="M70 110 
+             Q75 108 85 106 
+             Q92 105 96 108 
+             L100 112 
+             L104 108 
+             Q108 105 115 106 
+             Q125 108 130 110 
+             Q120 112 110 112 
+             Q104 111 100 112 
+             Q96 111 90 112 
+             Q80 112 70 110" 
+          fill="url(#upperLipGrad)"/>
+    
+    <!-- Cupid's bow detail -->
+    <path d="M92 107 Q96 104 100 108 Q104 104 108 107" 
+          stroke="#MOUTH_SECONDARY" stroke-width="0.8" fill="none" opacity="0.6"/>
+    
+    <!-- Upper lip top line -->
+    <path d="M70 110 Q85 105 96 108 L100 112 L104 108 Q115 105 130 110" 
+          stroke="#MOUTH_SECONDARY" stroke-width="0.8" fill="none" opacity="0.5"/>
+    
+    <!-- Philtrum indent shadows -->
+    <path d="M96 108 L97 104" stroke="#SKIN_SHADOW" stroke-width="0.5" fill="none" opacity="0.2"/>
+    <path d="M104 108 L103 104" stroke="#SKIN_SHADOW" stroke-width="0.5" fill="none" opacity="0.2"/>
+  </g>
+
+  <!-- LOWER LIP -->
+  <g id="lowerLip">
+    <!-- Main lower lip shape - fuller -->
+    <path d="M70 110 
+             Q80 112 90 113 
+             Q100 114 110 113 
+             Q120 112 130 110 
+             Q125 125 100 128 
+             Q75 125 70 110" 
+          fill="url(#lowerLipGrad)"/>
+    
+    <!-- Lower lip highlight center -->
+    <ellipse cx="100" cy="118" rx="18" ry="6" fill="url(#lipHighlight)"/>
+    
+    <!-- Lower lip fullness highlight -->
+    <path d="M85 117 Q100 122 115 117" 
+          stroke="white" stroke-width="2" fill="none" opacity="0.15"/>
+    
+    <!-- Lower lip bottom contour -->
+    <path d="M75 122 Q90 128 100 128 Q110 128 125 122" 
+          stroke="#SKIN_SHADOW" stroke-width="0.8" fill="none" opacity="0.25"/>
+    
+    <!-- Lower lip bottom shadow -->
+    <path d="M78 125 Q100 132 122 125" 
+          stroke="#SKIN_SHADOW" stroke-width="1.2" fill="none" opacity="0.2"/>
+  </g>
+
+  <!-- LIP LINE / MOUTH CREASE -->
+  <g id="lipLine">
+    <!-- Main mouth line -->
+    <path d="M70 110 
+             Q85 115 100 112 
+             Q115 115 130 110" 
+          stroke="#MOUTH_SECONDARY" stroke-width="1.5" fill="none"/>
+    
+    <!-- Subtle smile curve -->
+    <path d="M72 111 Q75 113 78 112" 
+          stroke="#MOUTH_SECONDARY" stroke-width="0.5" fill="none" opacity="0.5"/>
+    <path d="M128 111 Q125 113 122 112" 
+          stroke="#MOUTH_SECONDARY" stroke-width="0.5" fill="none" opacity="0.5"/>
+  </g>
+
+  <!-- MOUTH CORNERS -->
+  <g id="mouthCorners">
+    <!-- Left corner shadow -->
+    <path d="M68 110 Q66 112 67 114" 
+          stroke="#SKIN_SHADOW" stroke-width="0.8" fill="none" opacity="0.3"/>
+    <circle cx="68" cy="111" r="1" fill="#SKIN_SHADOW" opacity="0.25"/>
+    
+    <!-- Right corner shadow -->
+    <path d="M132 110 Q134 112 133 114" 
+          stroke="#SKIN_SHADOW" stroke-width="0.8" fill="none" opacity="0.3"/>
+    <circle cx="132" cy="111" r="1" fill="#SKIN_SHADOW" opacity="0.25"/>
+  </g>
+
+  <!-- TEETH HINTS (subtle, closed mouth) -->
+  <g id="teethHints">
+    <!-- Subtle teeth visibility through slightly parted center -->
+    <path d="M95 111 L100 112 L105 111" 
+          stroke="white" stroke-width="0.5" fill="none" opacity="0.15"/>
+  </g>
+
+  <!-- LIP TEXTURE -->
+  <g id="lipTexture">
+    <!-- Vertical lip lines (very subtle) -->
+    <g stroke="#MOUTH_SECONDARY" stroke-width="0.3" fill="none" opacity="0.2">
+      <path d="M75 112 L76 120"/>
+      <path d="M80 112 L81 122"/>
+      <path d="M85 112 L86 124"/>
+      <path d="M90 113 L91 126"/>
+      <path d="M95 113 L96 127"/>
+      <path d="M100 114 L100 127"/>
+      <path d="M105 113 L104 127"/>
+      <path d="M110 113 L109 126"/>
+      <path d="M115 112 L114 124"/>
+      <path d="M120 112 L119 122"/>
+      <path d="M125 112 L124 120"/>
+    </g>
+  </g>
+
+</svg>
